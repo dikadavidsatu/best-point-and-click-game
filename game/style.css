@@ -1,0 +1,29 @@
+/* The Lantern Keeper's Last Night — page chrome around the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0d0a14; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #f3e6c8;
+}
+#stage { width: min(1280px, 100vw); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #141021;
+  border: 3px solid #3a2c1c;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 0 60px rgba(255, 190, 90, 0.12);
+}
+#hint {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: #bfae8e;
+}
